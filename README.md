@@ -1,28 +1,48 @@
-## Hi, I'm Emerson Jr.
+# Emerson Junior
 
-<div>
-  <a href="https://github.com/emersonjr07">
-  <img width="400" src="https://github-readme-stats.vercel.app/api?username=emersonjr07&show_icons=true&theme=chartreuse-dark&include_all_commits=true&count_private=true"/>
-  <img width="400" src="https://github-readme-stats.vercel.app/api/top-langs/?username=emersonjr07&layout=compact&langs_count=7&theme=chartreuse-dark"/>
-</div>
-  
-#### Learning
-  
-<div style="display: inline_block"><br>
-  
-  <img align="center" alt="Emerson-HTML" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-plain.svg">
-  <img align="center" alt="Emerson-CSS" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain.svg">
-  <img align="center" alt="Emerson-Js" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Emerson-Java" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg">
-</div>
-   
-  ##
- 
-<div> 
-  <a href="https://instagram.com/emerson.jr07" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
- 	<a href = "mailto:emerson.jr06@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/emersonjr07/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
- 
-  ![Snake animation](https://github.com/emersonjr07/emersonjr07/blob/output/github-contribution-grid-snake.svg)
- 
-</div>
+**Software Developer · TypeScript, Node.js & React**
+
+I build web applications, APIs and integrations, connecting product interfaces with the services and data behind them. My experience combines production backend systems with hands-on product development using React and Next.js.
+
+## What I bring
+
+- **Product development:** web interfaces, business workflows and relational data modeling.
+- **APIs & integrations:** REST APIs, webhooks, third-party services and asynchronous processing.
+- **Production reliability:** incident investigation, query optimization, observability and release support.
+- **Applied AI:** LLM and Retrieval-Augmented Generation (RAG) integrations for conversational applications.
+
+## Selected work
+
+### DataWho
+Contributing to a data platform spanning APIs, background processing and web interfaces, with a focus on integrations and operational workflows.
+
+### HabitaStudio
+Developing a multi-tenant real estate CRM and public-facing website using Next.js, React and PostgreSQL, connecting commercial workflows with property information.
+
+### Production systems at Grupo Villela
+Developed and maintained Node.js and TypeScript services, integrated external platforms, implemented asynchronous messaging and investigated production issues. Work included MongoDB query and indexing improvements, observability and AI-enabled conversational features.
+
+Some of this work is in private repositories. Descriptions here are limited to a high-level overview.
+
+## Technical toolkit
+
+**Web & services** · TypeScript, JavaScript, React, Next.js, Node.js, NestJS  
+**Data** · PostgreSQL, Prisma, MongoDB, Mongoose  
+**Delivery & operations** · Git, Docker, Microsoft Azure, Azure Service Bus, Application Insights  
+**APIs & AI** · REST, webhooks, Postman, Swagger, LLM integrations, RAG
+
+## Let's connect
+
+Based in Gravataí, RS, Brazil. Open to software development opportunities in Brazil and internationally, across web products, APIs, integrations and applied AI.
+
+[LinkedIn](https://www.linkedin.com/in/emersonjr07/) · [Email](mailto:emerson.jr06@gmail.com)
+
+
+
+
+
+
+
+
+
+
